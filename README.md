@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<b><a href="assets/MyMask-AI-Studio-4.pdf">View the presentation (PDF)</a></b> &nbsp; · &nbsp; <a href="#pricing">Compare licenses</a> &nbsp; · &nbsp; <a href="#screenshots">Screenshots</a> &nbsp; · &nbsp; <a href="https://mymask.ai/#download">Download Studio</a>
+<b><a href="assets/MyMask-AI-Studio-4-Overview.pdf">View the presentation (PDF)</a></b> &nbsp; · &nbsp; <a href="#licenses">Compare licenses</a> &nbsp; · &nbsp; <a href="#screenshots">Screenshots</a> &nbsp; · &nbsp; <a href="https://mymask.ai/#download">Download Studio</a>
 
 </div>
 
@@ -18,23 +18,21 @@ Studio processes photos and video locally on your NVIDIA GPU. It connects to the
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
-## Pricing
+## Licenses
 
-All prices are in **USD per computer**. Lite and Premium are one-time purchases with a fresh allowance each month. Pro is a monthly subscription.
+Each license covers one computer. [Sign in to Drogoz Network](https://drogoz.network/login) to see your individual rates.
 
-| License | Price | Studio time |
-| --- | ---: | --- |
-| **Lite** | $1,000 once | 5 hours each month |
-| **Premium** | $2,000 once | 15 hours each month |
-| **Pro** | $3,499 per month | Unlimited while active |
+| License | Access | Studio time |
+| --- | --- | --- |
+| **Lite** | One-time license | 5 hours each month |
+| **Premium** | One-time license | 15 hours each month |
+| **Pro** | Monthly subscription | Unlimited while active |
 
-**Lite and Premium.** Studio counts time whenever the app is open, even when paused or minimized. Unused monthly hours expire at midnight on the first day of each month, Tbilisi time.
+**Lite and Premium** count time whenever Studio is open, even when paused or minimized. Unused monthly hours expire at midnight on the first day of each month, Tbilisi time.
 
-**Extra hours.** An active Lite or Premium license can add **5 hours for <span>$</span>1,000** or **15 hours for <span>$</span>2,000**. Studio uses the monthly allowance first. Unused extra hours carry over. Extra hours have fixed prices and do not qualify for discounts.
+**Extra hours** come in blocks of 5 or 15 hours for active Lite and Premium licenses. Studio uses the monthly allowance first. Unused extra hours carry over.
 
-**Pro.** The listed price is before discounts. Use the [Pro calculator](https://mymask.ai/#pricing) to check the total for your number of computers, term and eligible discounts. Renew from your dashboard.
-
-[Purchase a license or add hours](https://mymask.ai/licenses/purchase/) · [Payment options](https://mymask.ai/#payments) · [Drogoz Network bundles](https://drogoz.network/#packages)
+**Pro** includes unlimited time for as long as your subscription is active. You can renew it from your dashboard.
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
@@ -58,10 +56,9 @@ Select any screenshot to open the full **1440 × 900** image. The [official gall
 </table>
 
 <details>
-<summary><b>Website and license comparison</b></summary>
+<summary><b>MyMask AI website</b></summary>
 <br/>
-<a href="assets/studio-v4/home.webp"><img src="assets/studio-v4/home.webp" width="49%" alt="MyMask AI Studio 4.0 download and preview on mymask.ai"/></a>
-<a href="assets/studio-v4/pricing.webp"><img src="assets/studio-v4/pricing.webp" width="49%" alt="Official comparison of Lite, Premium and Pro per computer"/></a>
+<a href="assets/studio-v4/home.webp"><img src="assets/studio-v4/home.webp" width="100%" alt="MyMask AI Studio 4.0 download and preview on mymask.ai"/></a>
 </details>
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
@@ -88,7 +85,7 @@ Use only images and footage you have permission to process. Obtain consent from 
 
 [MyMask AI](https://mymask.ai/) · [Terms](https://mymask.ai/legal/terms/) · [Acceptable use](https://mymask.ai/legal/acceptable-use/) · [Privacy](https://mymask.ai/legal/privacy/) · [Refunds](https://mymask.ai/legal/refund/)
 
-[Drogoz Network service page](https://drogoz.network/services/MyMask/) · [Network presentation](https://drogoz.network/presentation/) · [Network pricing](https://drogoz.network/pricing/)
+[Drogoz Network service page](https://drogoz.network/services/MyMask/) · [Network presentation](https://drogoz.network/presentation/)
 
 <img src="assets/divider.svg" width="100%" height="4" alt=""/>
 
