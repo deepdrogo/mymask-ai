@@ -2,8 +2,6 @@
 
 <a href="https://mymask.ai/"><picture><source media="(max-width: 900px)" srcset="assets/banner-mobile.svg"><img src="assets/banner.svg" width="100%" alt="MyMask AI Studio and MyMask Cloud for Windows"/></picture></a>
 
-<br/><br/>
-
 <b><a href="assets/MyMask-AI-Studio-4-Overview.pdf">View the presentation (PDF)</a></b> &nbsp; · &nbsp; <a href="#screenshots">Screenshots</a> &nbsp; · &nbsp; <a href="#licenses">Licenses</a> &nbsp; · &nbsp; <a href="https://mymask.ai/demo/">Try the demo</a> &nbsp; · &nbsp; <a href="https://mymask.ai/academy/">Academy</a>
 
 </div>
@@ -28,8 +26,12 @@ Select an image to open it at full resolution. The browser demo uses sample foot
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/demo-swap.webp"><img src="assets/showcase/demo-swap.webp" width="100%" alt="Interactive demo · Compare the original and the preview."/></a><br/><b>Interactive demo</b><br/>Compare the original and the preview.</td>
-<td width="50%" valign="top"><a href="assets/showcase/cloud-gpu.webp"><img src="assets/showcase/cloud-gpu.webp" width="100%" alt="MyMask Cloud · See how the hosted GPU processes a frame."/></a><br/><b>MyMask Cloud</b><br/>See how the hosted GPU processes a frame.</td>
+<td width="50%" valign="middle" align="center"><a href="assets/showcase/demo-swap.webp"><img src="assets/showcase/demo-swap.webp" width="100%" alt="Interactive demo · Compare the original and the preview."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/showcase/cloud-gpu.webp"><img src="assets/showcase/cloud-gpu.webp" width="100%" alt="MyMask Cloud · See how the hosted GPU processes a frame."/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left"><b>Interactive demo</b><br/>Compare the original and the preview.</td>
+<td width="50%" valign="top" align="left"><b>MyMask Cloud</b><br/>See how the hosted GPU processes a frame.</td>
 </tr>
 </table>
 
@@ -39,8 +41,12 @@ Select an image to open it at full resolution. The browser demo uses sample foot
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/studio-v4/output.webp"><img src="assets/studio-v4/output.webp" width="100%" alt="Camera Output · Check the feed your video app receives."/></a><br/><b>Camera Output</b><br/>Check the feed your video app receives.</td>
-<td width="50%" valign="top"><a href="assets/studio-v4/quality.webp"><img src="assets/studio-v4/quality.webp" width="100%" alt="Face Tune quality · Compare Fast, Balanced and Fine detail."/></a><br/><b>Face Tune quality</b><br/>Compare Fast, Balanced and Fine detail.</td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/output.webp"><img src="assets/studio-v4/output.webp" width="100%" alt="Camera Output · Check the feed your video app receives."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/quality.webp"><img src="assets/studio-v4/quality.webp" width="100%" alt="Face Tune quality · Compare Fast, Balanced and Fine detail."/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left"><b>Camera Output</b><br/>Check the feed your video app receives.</td>
+<td width="50%" valign="top" align="left"><b>Face Tune quality</b><br/>Compare Fast, Balanced and Fine detail.</td>
 </tr>
 </table>
 
@@ -50,12 +56,20 @@ Select an image to open it at full resolution. The browser demo uses sample foot
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/studio-v4/step1.webp"><img src="assets/studio-v4/step1.webp" width="100%" alt="Video library · Choose a camera or a video file."/></a><br/><b>Video library</b><br/>Choose a camera or a video file.</td>
-<td width="50%" valign="top"><a href="assets/studio-v4/step2.webp"><img src="assets/studio-v4/step2.webp" width="100%" alt="Face detection · Find faces in the selected frame."/></a><br/><b>Face detection</b><br/>Find faces in the selected frame.</td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/step1.webp"><img src="assets/studio-v4/step1.webp" width="100%" alt="Video library · Choose a camera or a video file."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/step2.webp"><img src="assets/studio-v4/step2.webp" width="100%" alt="Face detection · Find faces in the selected frame."/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="assets/studio-v4/step3.webp"><img src="assets/studio-v4/step3.webp" width="100%" alt="Face selection · Choose a face from the thumbnails."/></a><br/><b>Face selection</b><br/>Choose a face from the thumbnails.</td>
-<td width="50%" valign="top"><a href="assets/studio-v4/step4.webp"><img src="assets/studio-v4/step4.webp" width="100%" alt="Portrait library · Add a portrait with permission."/></a><br/><b>Portrait library</b><br/>Add a portrait with permission.</td>
+<td width="50%" valign="top" align="left"><b>Video library</b><br/>Choose a camera or a video file.</td>
+<td width="50%" valign="top" align="left"><b>Face detection</b><br/>Find faces in the selected frame.</td>
+</tr>
+<tr>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/step3.webp"><img src="assets/studio-v4/step3.webp" width="100%" alt="Face selection · Choose a face from the thumbnails."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/step4.webp"><img src="assets/studio-v4/step4.webp" width="100%" alt="Portrait library · Add a portrait with permission."/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left"><b>Face selection</b><br/>Choose a face from the thumbnails.</td>
+<td width="50%" valign="top" align="left"><b>Portrait library</b><br/>Add a portrait with permission.</td>
 </tr>
 </table>
 
@@ -67,16 +81,28 @@ Select an image to open it at full resolution. The browser demo uses sample foot
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/studio-v4/look.webp"><img src="assets/studio-v4/look.webp" width="100%" alt="Look · Adjust sharpness and color."/></a><br/><b>Look</b><br/>Adjust sharpness and color.</td>
-<td width="50%" valign="top"><a href="assets/studio-v4/fit.webp"><img src="assets/studio-v4/fit.webp" width="100%" alt="Fit · Refine the fit of the selected face."/></a><br/><b>Fit</b><br/>Refine the fit of the selected face.</td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/look.webp"><img src="assets/studio-v4/look.webp" width="100%" alt="Look · Adjust sharpness and color."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/fit.webp"><img src="assets/studio-v4/fit.webp" width="100%" alt="Fit · Refine the fit of the selected face."/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="assets/studio-v4/view.webp"><img src="assets/studio-v4/view.webp" width="100%" alt="View · Inspect the result in the preview."/></a><br/><b>View</b><br/>Inspect the result in the preview.</td>
-<td width="50%" valign="top"><a href="assets/studio-v4/guide.webp"><img src="assets/studio-v4/guide.webp" width="100%" alt="Guide · Follow the steps in the workspace."/></a><br/><b>Guide</b><br/>Follow the steps in the workspace.</td>
+<td width="50%" valign="top" align="left"><b>Look</b><br/>Adjust sharpness and color.</td>
+<td width="50%" valign="top" align="left"><b>Fit</b><br/>Refine the fit of the selected face.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="assets/studio-v4/camera.webp"><img src="assets/studio-v4/camera.webp" width="100%" alt="Camera help · Review virtual camera setup."/></a><br/><b>Camera help</b><br/>Review virtual camera setup.</td>
-<td width="50%" valign="top"><a href="assets/studio-v4/vram.webp"><img src="assets/studio-v4/vram.webp" width="100%" alt="GPU memory · Read the guidance on video memory."/></a><br/><b>GPU memory</b><br/>Read the guidance on video memory.</td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/view.webp"><img src="assets/studio-v4/view.webp" width="100%" alt="View · Inspect the result in the preview."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/guide.webp"><img src="assets/studio-v4/guide.webp" width="100%" alt="Guide · Follow the steps in the workspace."/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left"><b>View</b><br/>Inspect the result in the preview.</td>
+<td width="50%" valign="top" align="left"><b>Guide</b><br/>Follow the steps in the workspace.</td>
+</tr>
+<tr>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/camera.webp"><img src="assets/studio-v4/camera.webp" width="100%" alt="Camera help · Review virtual camera setup."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/vram.webp"><img src="assets/studio-v4/vram.webp" width="100%" alt="GPU memory · Read the guidance on video memory."/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left"><b>Camera help</b><br/>Review virtual camera setup.</td>
+<td width="50%" valign="top" align="left"><b>GPU memory</b><br/>Read the guidance on video memory.</td>
 </tr>
 </table>
 
@@ -86,8 +112,12 @@ Select an image to open it at full resolution. The browser demo uses sample foot
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/demo-desktop.webp"><img src="assets/showcase/demo-desktop.webp" width="100%" alt="Browser demo · Explore the controls with sample footage."/></a><br/><b>Browser demo</b><br/>Explore the controls with sample footage.</td>
-<td width="50%" valign="top"><a href="assets/showcase/academy-desktop.webp"><img src="assets/showcase/academy-desktop.webp" width="100%" alt="MyMask Academy · Follow the video lessons in English."/></a><br/><b>MyMask Academy</b><br/>Follow the video lessons in English.</td>
+<td width="50%" valign="middle" align="center"><a href="assets/showcase/demo-desktop.webp"><img src="assets/showcase/demo-desktop.webp" width="100%" alt="Browser demo · Explore the controls with sample footage."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/showcase/academy-desktop.webp"><img src="assets/showcase/academy-desktop.webp" width="100%" alt="MyMask Academy · Follow the video lessons in English."/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left"><b>Browser demo</b><br/>Explore the controls with sample footage.</td>
+<td width="50%" valign="top" align="left"><b>MyMask Academy</b><br/>Follow the video lessons in English.</td>
 </tr>
 </table>
 
@@ -97,19 +127,31 @@ Select an image to open it at full resolution. The browser demo uses sample foot
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/demo-tune.webp"><img src="assets/showcase/demo-tune.webp" width="100%" alt="Color and light · Adjust the demo preview."/></a><br/><b>Color and light</b><br/>Adjust the demo preview.</td>
-<td width="50%" valign="top"><a href="assets/showcase/demo-camera.webp"><img src="assets/showcase/demo-camera.webp" width="100%" alt="Camera Output · Inspect the simulated camera feed."/></a><br/><b>Camera Output</b><br/>Inspect the simulated camera feed.</td>
+<td width="50%" valign="middle" align="center"><a href="assets/showcase/demo-tune.webp"><img src="assets/showcase/demo-tune.webp" width="100%" alt="Color and light · Adjust the demo preview."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/showcase/demo-camera.webp"><img src="assets/showcase/demo-camera.webp" width="100%" alt="Camera Output · Inspect the simulated camera feed."/></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="assets/showcase/demo-quality.webp"><img src="assets/showcase/demo-quality.webp" width="100%" alt="Quality guide · Review the three detail settings."/></a><br/><b>Quality guide</b><br/>Review the three detail settings.</td>
-<td width="50%" valign="top"><a href="assets/showcase/gallery.webp"><img src="assets/showcase/gallery.webp" width="100%" alt="Studio gallery · Browse the app screenshots."/></a><br/><b>Studio gallery</b><br/>Browse the app screenshots.</td>
+<td width="50%" valign="top" align="left"><b>Color and light</b><br/>Adjust the demo preview.</td>
+<td width="50%" valign="top" align="left"><b>Camera Output</b><br/>Inspect the simulated camera feed.</td>
+</tr>
+<tr>
+<td width="50%" valign="middle" align="center"><a href="assets/showcase/demo-quality.webp"><img src="assets/showcase/demo-quality.webp" width="100%" alt="Quality guide · Review the three detail settings."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/showcase/gallery.webp"><img src="assets/showcase/gallery.webp" width="100%" alt="Studio gallery · Browse the app screenshots."/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left"><b>Quality guide</b><br/>Review the three detail settings.</td>
+<td width="50%" valign="top" align="left"><b>Studio gallery</b><br/>Browse the app screenshots.</td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="assets/studio-v4/home.webp"><img src="assets/studio-v4/home.webp" width="100%" alt="Studio for Windows · Use your own NVIDIA GPU."/></a><br/><b>Studio for Windows</b><br/>Use your own NVIDIA GPU.</td>
-<td width="50%" valign="top"><a href="assets/showcase/download.webp"><img src="assets/showcase/download.webp" width="100%" alt="Download options · Check the installer requirements."/></a><br/><b>Download options</b><br/>Check the installer requirements.</td>
+<td width="50%" valign="middle" align="center"><a href="assets/studio-v4/home.webp"><img src="assets/studio-v4/home.webp" width="100%" alt="Studio for Windows · Use your own NVIDIA GPU."/></a></td>
+<td width="50%" valign="middle" align="center"><a href="assets/showcase/download.webp"><img src="assets/showcase/download.webp" width="100%" alt="Download options · Check the installer requirements."/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left"><b>Studio for Windows</b><br/>Use your own NVIDIA GPU.</td>
+<td width="50%" valign="top" align="left"><b>Download options</b><br/>Check the installer requirements.</td>
 </tr>
 </table>
 
